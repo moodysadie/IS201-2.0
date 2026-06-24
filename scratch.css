@@ -1,0 +1,148 @@
+:root {
+  --page-bg: #f5f0e8;
+  --accent: #4b75a1;
+  --text: #333333;
+  --card-bg: rgba(255, 255, 255, 0.95);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background-color: var(--page-bg);
+  line-height: 1.6;
+}
+
+.hero {
+  background: linear-gradient(135deg, #6a9ac4 0%, #eef2f7 100%);
+  color: white;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-family: 'Georgia', serif;
+  font-size: 3rem;
+  margin: 0 0 12px;
+}
+
+.top-nav {
+  display: inline-flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+
+.top-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 16px;
+  border: 2px solid white;
+  border-radius: 28px;
+}
+
+.page-body {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 32px 24px;
+}
+
+.about-box,
+.media-section,
+.anchor-box,
+.card {
+  background: var(--card-bg);
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+}
+
+.about-box {
+  margin-bottom: 28px;
+}
+
+.about-box h2,
+.video-block h2,
+.tableau-block h2,
+.anchor-box h2 {
+  font-family: 'Georgia', serif;
+  color: var(--accent);
+}
+
+.about-box ol {
+  padding-left: 1.2rem;
+}
+
+.about-box ul {
+  padding-left: 1.2rem;
+}
+
+.hobby-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  min-height: 220px;
+}
+
+.media-section {
+  display: grid;
+  gap: 28px;
+  margin-bottom: 28px;
+}
+
+.video-block iframe,
+.tableau-block iframe {
+  width: 100%;
+  min-height: 360px;
+  border-radius: 14px;
+  border: 2px solid #d1d9e7;
+}
+
+.anchor-box {
+  text-align: center;
+}
+
+.anchor-box a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.page-footer {
+  background-color: #e3e8ee;
+  padding: 18px 24px;
+  text-align: center;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 720px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .top-nav {
+    justify-content: center;
+  }
+}
